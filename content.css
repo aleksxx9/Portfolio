@@ -45,7 +45,8 @@ body::-webkit-scrollbar-track {
 	width: 300px;
 }
 
-.main .hCenter, .mainAbout .hCenter {
+.main .hCenter,
+.mainAbout .hCenter {
 	text-align: center;
 }
 
@@ -68,56 +69,69 @@ body::-webkit-scrollbar-track {
 	display: block;
 }
 
-.list, ul {
-	margin-top:0px;
-	margin-bottom:0px;
+.list,
+ul {
+	margin-top: 0px;
+	margin-bottom: 0px;
 }
 
 @media screen and (min-width: 800px) {
 	.block {
 		display: flex;
 	}
+
 	.text {
 		text-align: center;
 		margin: 0;
 	}
+
 	.invisible {
 		display: none;
 	}
-	ul{
-		margin-bottom:16px;
+
+	ul {
+		margin-bottom: 16px;
 	}
+
 	.list {
 		padding-left: 25vw;
 	}
+
 	.full .card {
 		flex-direction: row;
 		display: flex;
 		display: inline;
 	}
+
 	.img {
 		width: 300px;
 		grid-row: span 2 / auto;
 	}
+
 	.img img {
 		aspect-ratio: 1/1;
 		object-fit: scale-down;
 	}
+
 	.row {
 		display: grid;
 		gap: 1rem;
 		grid-template-columns: repeat(4, minmax(140, 1fr));
 	}
+
 	.card-tall {
 		grid-row: span 2 / auto;
 	}
+
 	.cardContent {
 		grid-column: span 3 / auto;
 		grid-row: span / auto;
 	}
+
 	.half {
 		grid-column: span 2 / auto;
 	}
+
 	.full {
 		grid-column: span 4 / auto;
 	}
